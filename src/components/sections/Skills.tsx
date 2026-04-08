@@ -8,7 +8,7 @@ import { skills, skillCategories } from "@/data/skills";
 import { cn } from "@/lib/utils";
 
 export default function Skills() {
-  const [activeTab, setActiveTab] = useState(skillCategories[0].key);
+  const [activeTab, setActiveTab] = useState<string>(skillCategories[0].key);
 
   const filteredSkills = skills.filter((s) => s.category === activeTab);
 

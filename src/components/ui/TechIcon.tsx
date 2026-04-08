@@ -1,9 +1,11 @@
+import type { ReactNode } from "react";
+
 interface TechIconProps {
   name: string;
   className?: string;
 }
 
-const icons: Record<string, JSX.Element> = {
+const icons: Record<string, ReactNode> = {
   html5: (
     <svg viewBox="0 0 24 24" fill="currentColor">
       <path d="M1.5 0h21l-1.91 21.563L11.977 24l-8.564-2.438L1.5 0zm7.031 9.75l-.232-2.718 10.059.003.071-.757.575-6.531H5.654l1.689 19.189L11.977 21l4.688-1.584.837-9.416H9.394l-.232 2.718h6.289l-.29 3.205-3.184.939-3.168-.939-.191-2.173H6.364l.38 4.313 5.233 1.485 5.247-1.485.67-7.503H8.531z" />

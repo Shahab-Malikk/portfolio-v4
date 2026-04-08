@@ -21,7 +21,7 @@ export default function SlideIn({
       initial={{ opacity: 0, x: direction === "left" ? -60 : 60 }}
       whileInView={{ opacity: 1, x: 0 }}
       viewport={{ once: true, amount: 0.3 }}
-      transition={{ duration: 0.6, delay, ease: "easeOut" }}
+      transition={{ duration: 0.6, delay, ease: "easeOut" as const }}
       className={className}
     >
       {children}
